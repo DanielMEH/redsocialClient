@@ -1,0 +1,2 @@
+# redsocialClient
+implementar Redsocial cliente
