@@ -136,7 +136,7 @@ export default function Register() {
                 </form>
 
                 <p className="text-gray-500 text-center mt-6 text-sm">
-                    ¿Ya tienes cuenta? <span className="text-blue-400 cursor-pointer hover:underline" onClick={() => navigate('/login')}>Inicia sesión</span>
+                    ¿Ya tienes cuenta? <span className="text-blue-400 cursor-pointer hover:underline" onClick={() => navigate('/')}>Inicia sesión</span>
                 </p>
             </div>
         </div>

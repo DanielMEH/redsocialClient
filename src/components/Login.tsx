@@ -55,6 +55,7 @@ export const Login = () => {
                                         if (response?.status != 200) {
 
                                             toast.error(response?.message, { position: 'top-left', theme: "dark", })
+                                            return
                                         }
 
                                         window.location.href = "/comunity";

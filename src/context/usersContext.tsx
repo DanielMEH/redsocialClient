@@ -66,6 +66,7 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
         const token = localStorage.getItem('token');
 
         if (!token) {
+            window.location.href = "/"
             console.error("No hay credenciales");
             return;
         }
